@@ -1,0 +1,15 @@
+[
+  {"event": "login_failed", "username": "admin", "ip": "192.168.1.10"},
+  {"event": "login_failed", "username": "admin", "ip": "192.168.1.10"},
+  {"event": "login_failed", "username": "admin", "ip": "192.168.1.10"},
+  {"event": "login_failed", "username": "admin", "ip": "192.168.1.10"},
+  {"event": "login_failed", "username": "admin", "ip": "192.168.1.10"},
+  {"event": "login_failed", "username": "admin", "ip": "192.168.1.10"},
+
+  {"event": "file_executed", "file": "unknown.exe", "ip": "192.168.1.5"},
+
+  {"event": "connection_attempt", "port": 22, "ip": "192.168.1.20"},
+  {"event": "connection_attempt", "port": 80, "ip": "192.168.1.20"},
+  {"event": "connection_attempt", "port": 443, "ip": "192.168.1.20"},
+  {"event": "connection_attempt", "port": 21, "ip": "192.168.1.20"}
+]

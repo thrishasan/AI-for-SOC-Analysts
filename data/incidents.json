@@ -1,0 +1,14 @@
+[
+  {
+    "attack": "Brute Force",
+    "response": "Block IP and enable MFA"
+  },
+  {
+    "attack": "Suspicious File Execution",
+    "response": "Isolate system and run antivirus scan"
+  },
+  {
+    "attack": "Port Scanning",
+    "response": "Block IP and monitor network traffic"
+  }
+]

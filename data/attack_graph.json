@@ -1,0 +1,14 @@
+{
+  "Brute Force": {
+    "next": ["Credential Theft"],
+    "impact": ["Account Compromise", "Unauthorized Access"]
+  },
+  "Suspicious File Execution": {
+    "next": ["Malware Infection"],
+    "impact": ["Data Loss", "System Damage"]
+  },
+  "Port Scanning": {
+    "next": ["Vulnerability Discovery"],
+    "impact": ["Potential Exploit"]
+  }
+}
